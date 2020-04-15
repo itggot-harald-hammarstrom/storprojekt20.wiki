@@ -7,3 +7,6 @@ Har börjat med koden på riktigt och vet ungefär vad jag ska göra. Vet inte r
 
 26/3-2020
 Har fått github att funka samt fått en ny uppgift att göra som jag börjat planera.
+
+14/4-2020
+Har äntligen kommit igång på riktigt med en riktig push för uppgiften jag fick. Har gjort lite då jag lyckats skapa funktioner i min index men de är inte riktigt klara. Har även lyckats rerouta home knappen vilket tog mig ett tag att lista ut men fick det att funka. Imon på lektionen ska jag fråga och försöka få hjälp av Emil för mina problem samt förhoppningsvis börja på login funktionen för min todo sida.
