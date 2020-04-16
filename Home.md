@@ -10,3 +10,6 @@ Har fått github att funka samt fått en ny uppgift att göra som jag börjat pl
 
 14/4-2020
 Har äntligen kommit igång på riktigt med en riktig push för uppgiften jag fick. Har gjort lite då jag lyckats skapa funktioner i min index men de är inte riktigt klara. Har även lyckats rerouta home knappen vilket tog mig ett tag att lista ut men fick det att funka. Imon på lektionen ska jag fråga och försöka få hjälp av Emil för mina problem samt förhoppningsvis börja på login funktionen för min todo sida.
+
+15/4-2020 
+Fortsatte lite med min sida men fick det förklarat för mig med att jag ska börja med ett grundprojekt som redan finns så ska fortsätta med det istället frammåt.Ska försöka göra lite varje dag frammåt och skriva dagbok och pusha på github varje gång.
